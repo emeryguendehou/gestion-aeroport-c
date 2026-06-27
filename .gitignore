@@ -1,0 +1,13 @@
+# Objets et binaires de compilation
+*.o
+*.a
+*.so
+*.exe
+PROJET
+
+# Fichiers générés à l'exécution
+log.txt
+
+# Fichiers système
+.DS_Store
+Thumbs.db
