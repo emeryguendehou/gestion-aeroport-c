@@ -1,0 +1,48 @@
+╔═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+║                                                                                                                                                                                                       ║
+║                                                                                                                                                                                                       ║
+║                                                                                    ╔═════════════════════════════╗                                                                                    ║
+║                                                                                    ║            NOTICE           ║                                                                                    ║
+║                                                                                    ╚═════════════════════════════╝                                                                                    ║
+║                                                                                                                                                                                                       ║
+║                                                                  1. ADD TAKEOFF PLANE                                                                                                                 ║
+║                                                                  Allows you to add an aircraft waiting for take-off belonging to the selected company.                                                ║
+║                                                                                                                                                                                                       ║
+║                                                                  2. ADD LANDING PLANE                                                                                                                 ║
+║                                                                  Allows you to add an aircraft waiting to land belonging to the selected company.                                                     ║
+║                                                                                                                                                                                                       ║
+║                                                                  3. DELETE TAKEOFF PLANE                                                                                                              ║
+║                                                                  Allows you to delete an aircraft waiting for take-off by entering its identifier (ID).                                               ║
+║                                                                                                                                                                                                       ║
+║                                                                  4. DELETE LANDING planes                                                                                                             ║
+║                                                                  Allows you to delete an aircraft waiting to land by entering its identifier (ID).                                                    ║
+║                                                                                                                                                                                                       ║
+║                                                                  5. PRIORITY                                                                                                                          ║
+║                                                                  Allows you to prioritize the landing of an aircraft by entering its identifier (ID).                                                 ║
+║                                                                                                                                                                                                       ║
+║                                                                  6. BLACKLIST                                                                                                                         ║
+║                                                                  Allows you to add the selected company to the blacklist.                                                                             ║
+║                                                                                                                                                                                                       ║
+║                                                                  7. DISPLAY COMPANY                                                                                                                   ║
+║                                                                  Allows you to see the list of aircraft of the selected company as well as their status.                                              ║
+║                                                                                                                                                                                                       ║ 
+║                                                                  8. DISPLAY TAKEOFF PLANE                                                                                                             ║
+║                                                                  Allows you to see the list of planes awaiting take-off.                                                                              ║
+║                                                                                                                                                                                                       ║
+║                                                                  9. DISPLAY LANDING PLANE                                                                                                             ║
+║                                                                  Allows you to see the list of planes awaiting landing.                                                                               ║
+║                                                                                                                                                                                                       ║
+║                                                                  10. ADD COMPANY                                                                                                                      ║
+║                                                                  Allows you to add a company                                                                                                          ║
+║                                                                                                                                                                                                       ║
+║                                                                  11. NOTICE                                                                                                                           ║
+║                                                                  Allows you to open the Airport Management notice.                                                                                    ║
+║                                                                                                                                                                                                       ║
+║                                                                  12. EXIT                                                                                                                             ║
+║                                                                  Allows you to exit Airport Management.                                                                                               ║
+║                                                                                                                                                                                                       ║
+║                                                                  To return to the main menu, enter 0.                                                                                                 ║
+║                   RETURN TO PRINCIPAL MENU ?                                                                                                                                                          ║
+║                   ¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯                                                                                                                                                          ║
+║                                                                                                                                                                                                       ║
+╚═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
